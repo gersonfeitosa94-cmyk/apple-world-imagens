@@ -1,0 +1,149 @@
+{
+  "projeto": "Apple World | Janelinha dos Trampos",
+  "total_imagens": 28,
+  "aprovadas": 28,
+  "status": "aprovado_pelo_usuario",
+  "publicado_no_github": false,
+  "arquivos": [
+    {
+      "arquivo": "iphone-15-azul.webp",
+      "modelo": "IPHONE 15",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-15-preto.webp",
+      "modelo": "IPHONE 15",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-15-rosa.webp",
+      "modelo": "IPHONE 15",
+      "cor": "rosa"
+    },
+    {
+      "arquivo": "iphone-16-azul.webp",
+      "modelo": "IPHONE 16",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-16-branco.webp",
+      "modelo": "IPHONE 16",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-16-preto.webp",
+      "modelo": "IPHONE 16",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-16-rosa.webp",
+      "modelo": "IPHONE 16",
+      "cor": "rosa"
+    },
+    {
+      "arquivo": "iphone-16-verde.webp",
+      "modelo": "IPHONE 16",
+      "cor": "verde"
+    },
+    {
+      "arquivo": "iphone-17-azul.webp",
+      "modelo": "IPHONE 17",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-17-branco.webp",
+      "modelo": "IPHONE 17",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-17-lilas.webp",
+      "modelo": "IPHONE 17",
+      "cor": "lilas"
+    },
+    {
+      "arquivo": "iphone-17-preto.webp",
+      "modelo": "IPHONE 17",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-17-pro-laranja.webp",
+      "modelo": "IPHONE 17 PRO",
+      "cor": "laranja"
+    },
+    {
+      "arquivo": "iphone-17-pro-max-azul.webp",
+      "modelo": "IPHONE 17 PRO MAX",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-17-pro-max-laranja.webp",
+      "modelo": "IPHONE 17 PRO MAX",
+      "cor": "laranja"
+    },
+    {
+      "arquivo": "iphone-17-pro-max-silver.webp",
+      "modelo": "IPHONE 17 PRO MAX",
+      "cor": "silver"
+    },
+    {
+      "arquivo": "iphone-17e-branco.webp",
+      "modelo": "IPHONE 17E",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-17e-preto.webp",
+      "modelo": "IPHONE 17E",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-17e-rosa-palido.webp",
+      "modelo": "IPHONE 17E ROSA",
+      "cor": "palido"
+    },
+    {
+      "arquivo": "iphone-18-pro-azul.webp",
+      "modelo": "IPHONE 18 PRO",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-18-pro-bordo.webp",
+      "modelo": "IPHONE 18 PRO",
+      "cor": "bordo"
+    },
+    {
+      "arquivo": "iphone-18-pro-max-azul.webp",
+      "modelo": "IPHONE 18 PRO MAX",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-18-pro-max-bordo.webp",
+      "modelo": "IPHONE 18 PRO MAX",
+      "cor": "bordo"
+    },
+    {
+      "arquivo": "iphone-18-pro-max-preto.webp",
+      "modelo": "IPHONE 18 PRO MAX",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-18-pro-max-silver.webp",
+      "modelo": "IPHONE 18 PRO MAX",
+      "cor": "silver"
+    },
+    {
+      "arquivo": "iphone-18-pro-preto.webp",
+      "modelo": "IPHONE 18 PRO",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-duo-branco.webp",
+      "modelo": "IPHONE DUO",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-duo-preto.webp",
+      "modelo": "IPHONE DUO",
+      "cor": "preto"
+    }
+  ]
+}

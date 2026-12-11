@@ -1,0 +1,1 @@
+Catálogo Apple World: 28 imagens aprovadas. Pasta imagens/ e índice imagens.json. Pacote pronto para upload ao projeto; não foi enviado ao GitHub nem ao site.
