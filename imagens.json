@@ -1,7 +1,7 @@
 {
   "projeto": "Apple World | Janelinha dos Trampos",
-  "total_imagens": 80,
-  "aprovadas": 80,
+  "total_imagens": 112,
+  "aprovadas": 112,
   "status": "aprovado_e_publicado",
   "publicado_no_github": true,
   "arquivos": [
@@ -404,6 +404,166 @@
       "arquivo": "iphone-duo-azul-escuro.webp",
       "modelo": "IPHONE DUO",
       "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-11-branco.webp",
+      "modelo": "IPHONE 11",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-11-lilas.webp",
+      "modelo": "IPHONE 11",
+      "cor": "lilas"
+    },
+    {
+      "arquivo": "iphone-11-preto.webp",
+      "modelo": "IPHONE 11",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-12-pro-azul.webp",
+      "modelo": "IPHONE 12 PRO",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-12-pro-branco.webp",
+      "modelo": "IPHONE 12 PRO",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-12-pro-max-branco.webp",
+      "modelo": "IPHONE 12 PRO MAX",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-12-pro-max-dourado.webp",
+      "modelo": "IPHONE 12 PRO MAX",
+      "cor": "dourado"
+    },
+    {
+      "arquivo": "iphone-12-pro-preto.webp",
+      "modelo": "IPHONE 12 PRO",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-12-vermelho.webp",
+      "modelo": "IPHONE 12",
+      "cor": "vermelho"
+    },
+    {
+      "arquivo": "iphone-13-pro-branco.webp",
+      "modelo": "IPHONE 13 PRO",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-13-pro-dourado.webp",
+      "modelo": "IPHONE 13 PRO",
+      "cor": "dourado"
+    },
+    {
+      "arquivo": "iphone-13-pro-max-branco.webp",
+      "modelo": "IPHONE 13 PRO MAX",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-13-pro-max-dourado.webp",
+      "modelo": "IPHONE 13 PRO MAX",
+      "cor": "dourado"
+    },
+    {
+      "arquivo": "iphone-13-vermelho.webp",
+      "modelo": "IPHONE 13",
+      "cor": "vermelho"
+    },
+    {
+      "arquivo": "iphone-14-plus-azul.webp",
+      "modelo": "IPHONE 14 PLUS",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-14-plus-branco.webp",
+      "modelo": "IPHONE 14 PLUS",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-14-plus-preto.webp",
+      "modelo": "IPHONE 14 PLUS",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-14-plus-roxo.webp",
+      "modelo": "IPHONE 14 PLUS",
+      "cor": "roxo"
+    },
+    {
+      "arquivo": "iphone-14-pro-branco.webp",
+      "modelo": "IPHONE 14 PRO",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-14-pro-dourado.webp",
+      "modelo": "IPHONE 14 PRO",
+      "cor": "dourado"
+    },
+    {
+      "arquivo": "iphone-14-pro-max-branco.webp",
+      "modelo": "IPHONE 14 PRO MAX",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-14-pro-max-dourado.webp",
+      "modelo": "IPHONE 14 PRO MAX",
+      "cor": "dourado"
+    },
+    {
+      "arquivo": "iphone-15-pro-branco.webp",
+      "modelo": "IPHONE 15 PRO",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-15-pro-natural.webp",
+      "modelo": "IPHONE 15 PRO",
+      "cor": "natural"
+    },
+    {
+      "arquivo": "iphone-16-plus-azul.webp",
+      "modelo": "IPHONE 16 PLUS",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-16-plus-branco.webp",
+      "modelo": "IPHONE 16 PLUS",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-16-plus-preto.webp",
+      "modelo": "IPHONE 16 PLUS",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-16-plus-rosa.webp",
+      "modelo": "IPHONE 16 PLUS",
+      "cor": "rosa"
+    },
+    {
+      "arquivo": "iphone-16-plus-verde.webp",
+      "modelo": "IPHONE 16 PLUS",
+      "cor": "verde"
+    },
+    {
+      "arquivo": "iphone-16-pro-branco.webp",
+      "modelo": "IPHONE 16 PRO",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-16-pro-natural.webp",
+      "modelo": "IPHONE 16 PRO",
+      "cor": "natural"
+    },
+    {
+      "arquivo": "iphone-16e-preto.webp",
+      "modelo": "IPHONE 16E",
+      "cor": "preto"
     }
   ]
 }
