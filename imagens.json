@@ -1,9 +1,9 @@
 {
   "projeto": "Apple World | Janelinha dos Trampos",
-  "total_imagens": 28,
-  "aprovadas": 28,
-  "status": "aprovado_pelo_usuario",
-  "publicado_no_github": false,
+  "total_imagens": 80,
+  "aprovadas": 80,
+  "status": "aprovado_e_publicado",
+  "publicado_no_github": true,
   "arquivos": [
     {
       "arquivo": "iphone-15-azul.webp",
@@ -97,8 +97,8 @@
     },
     {
       "arquivo": "iphone-17e-rosa-palido.webp",
-      "modelo": "IPHONE 17E",
-      "cor": "rosa"
+      "modelo": "IPHONE 17E ROSA",
+      "cor": "palido"
     },
     {
       "arquivo": "iphone-18-pro-azul.webp",
@@ -144,6 +144,266 @@
       "arquivo": "iphone-duo-preto.webp",
       "modelo": "IPHONE DUO",
       "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-12-azul.webp",
+      "modelo": "IPHONE 12",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-12-preto.webp",
+      "modelo": "IPHONE 12",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-12-pro-max-azul.webp",
+      "modelo": "IPHONE 12 PRO MAX",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-12-pro-max-preto.webp",
+      "modelo": "IPHONE 12 PRO MAX",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-12-roxo.webp",
+      "modelo": "IPHONE 12",
+      "cor": "roxo"
+    },
+    {
+      "arquivo": "iphone-12-verde.webp",
+      "modelo": "IPHONE 12",
+      "cor": "verde"
+    },
+    {
+      "arquivo": "iphone-13-azul.webp",
+      "modelo": "IPHONE 13",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-13-branco.webp",
+      "modelo": "IPHONE 13",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-13-preto.webp",
+      "modelo": "IPHONE 13",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-13-pro-azul.webp",
+      "modelo": "IPHONE 13 PRO",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-13-pro-max-azul.webp",
+      "modelo": "IPHONE 13 PRO MAX",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-13-pro-max-preto.webp",
+      "modelo": "IPHONE 13 PRO MAX",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-13-pro-preto.webp",
+      "modelo": "IPHONE 13 PRO",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-13-pro-verde.webp",
+      "modelo": "IPHONE 13 PRO",
+      "cor": "verde"
+    },
+    {
+      "arquivo": "iphone-13-rosa.webp",
+      "modelo": "IPHONE 13",
+      "cor": "rosa"
+    },
+    {
+      "arquivo": "iphone-13-verde.webp",
+      "modelo": "IPHONE 13",
+      "cor": "verde"
+    },
+    {
+      "arquivo": "iphone-14-azul.webp",
+      "modelo": "IPHONE 14",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-14-branco.webp",
+      "modelo": "IPHONE 14",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-14-plus-vermelho.webp",
+      "modelo": "IPHONE 14 PLUS",
+      "cor": "vermelho"
+    },
+    {
+      "arquivo": "iphone-14-preto.webp",
+      "modelo": "IPHONE 14",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-14-pro-max-preto.webp",
+      "modelo": "IPHONE 14 PRO MAX",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-14-pro-max-roxo.webp",
+      "modelo": "IPHONE 14 PRO MAX",
+      "cor": "roxo"
+    },
+    {
+      "arquivo": "iphone-14-pro-preto.webp",
+      "modelo": "IPHONE 14 PRO",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-14-pro-roxo.webp",
+      "modelo": "IPHONE 14 PRO",
+      "cor": "roxo"
+    },
+    {
+      "arquivo": "iphone-14-roxo.webp",
+      "modelo": "IPHONE 14",
+      "cor": "roxo"
+    },
+    {
+      "arquivo": "iphone-14-vermelho.webp",
+      "modelo": "IPHONE 14",
+      "cor": "vermelho"
+    },
+    {
+      "arquivo": "iphone-15-plus-amarelo.webp",
+      "modelo": "IPHONE 15 PLUS",
+      "cor": "amarelo"
+    },
+    {
+      "arquivo": "iphone-15-plus-azul.webp",
+      "modelo": "IPHONE 15 PLUS",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-15-plus-preto.webp",
+      "modelo": "IPHONE 15 PLUS",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-15-plus-rosa.webp",
+      "modelo": "IPHONE 15 PLUS",
+      "cor": "rosa"
+    },
+    {
+      "arquivo": "iphone-15-plus-verde.webp",
+      "modelo": "IPHONE 15 PLUS",
+      "cor": "verde"
+    },
+    {
+      "arquivo": "iphone-15-pro-azul.webp",
+      "modelo": "IPHONE 15 PRO",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-15-pro-max-azul.webp",
+      "modelo": "IPHONE 15 PRO MAX",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-15-pro-max-branco.webp",
+      "modelo": "IPHONE 15 PRO MAX",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-15-pro-max-natural.webp",
+      "modelo": "IPHONE 15 PRO MAX",
+      "cor": "natural"
+    },
+    {
+      "arquivo": "iphone-15-pro-max-preto.webp",
+      "modelo": "IPHONE 15 PRO MAX",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-15-pro-preto.webp",
+      "modelo": "IPHONE 15 PRO",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-15-verde.webp",
+      "modelo": "IPHONE 15",
+      "cor": "verde"
+    },
+    {
+      "arquivo": "iphone-16-pro-desert.webp",
+      "modelo": "IPHONE 16 PRO",
+      "cor": "desert"
+    },
+    {
+      "arquivo": "iphone-16-pro-max-branco.webp",
+      "modelo": "IPHONE 16 PRO MAX",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-16-pro-max-desert.webp",
+      "modelo": "IPHONE 16 PRO MAX",
+      "cor": "desert"
+    },
+    {
+      "arquivo": "iphone-16-pro-max-natural.webp",
+      "modelo": "IPHONE 16 PRO MAX",
+      "cor": "natural"
+    },
+    {
+      "arquivo": "iphone-16-pro-max-preto.webp",
+      "modelo": "IPHONE 16 PRO MAX",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-16-pro-preto.webp",
+      "modelo": "IPHONE 16 PRO",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-16e-branco.webp",
+      "modelo": "IPHONE 16E",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-17-pro-azul.webp",
+      "modelo": "IPHONE 17 PRO",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-17-pro-prata.webp",
+      "modelo": "IPHONE 17 PRO",
+      "cor": "prata"
+    },
+    {
+      "arquivo": "iphone-17-verde.webp",
+      "modelo": "IPHONE 17",
+      "cor": "verde"
+    },
+    {
+      "arquivo": "iphone-18-pro-azul-claro.webp",
+      "modelo": "IPHONE 18 PRO",
+      "cor": "azul claro"
+    },
+    {
+      "arquivo": "iphone-18-pro-max-azul-claro.webp",
+      "modelo": "IPHONE 18 PRO MAX",
+      "cor": "azul claro"
+    },
+    {
+      "arquivo": "iphone-18-pro-prata.webp",
+      "modelo": "IPHONE 18 PRO",
+      "cor": "prata"
+    },
+    {
+      "arquivo": "iphone-duo-azul-escuro.webp",
+      "modelo": "IPHONE DUO",
+      "cor": "azul escuro"
     }
   ]
 }
