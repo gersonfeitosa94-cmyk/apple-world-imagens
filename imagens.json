@@ -564,6 +564,21 @@
       "arquivo": "iphone-16e-preto.webp",
       "modelo": "IPHONE 16E",
       "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-18-pro-max-silver.webp",
+      "modelo": "IPHONE 18 PRO MAX",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-18-pro-prata.webp",
+      "modelo": "IPHONE 18 PRO",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-17-pro-prata.webp",
+      "modelo": "IPHONE 17 PRO",
+      "cor": "branco"
     }
   ]
 }
