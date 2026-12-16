@@ -1,1 +1,6 @@
-Catálogo Apple World: 28 imagens aprovadas. Pasta imagens/ e índice imagens.json. Pacote pronto para upload ao projeto; não foi enviado ao GitHub nem ao site.
+Apple World | Janelinha dos Trampos — banco de imagens
+
+O repositório contém 247 imagens WebP em imagens/: 112 Apple e 135 Android.
+O arquivo imagens.json é consultado pelo site. Ele mantém as entradas Apple, acrescenta mapeamentos Android por modelo/cor para compatibilidade e preserva os 220 registros Android detalhados em android.variants.
+
+O arquivo resolver-android.mjs permite resolver com exatidão modelo, RAM, armazenamento, cor e, quando aplicável, rede 4G/5G. Os caminhos são relativos à raiz deste repositório.
