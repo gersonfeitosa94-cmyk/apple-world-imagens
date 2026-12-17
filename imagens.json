@@ -2104,6 +2104,281 @@
       "arquivo": "redmi-note-17-pro-max-roxo.webp",
       "modelo": "xiaomi redmi note 17 pro max 5g",
       "cor": "roxo"
+    },
+    {
+      "arquivo": "infinix-hot-70-azul.webp",
+      "modelo": "INFINIX HOT 70 NFC",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "infinix-hot-70-cinza.webp",
+      "modelo": "INFINIX HOT 70 NFC",
+      "cor": "Cinza"
+    },
+    {
+      "arquivo": "infinix-hot-70-preto.webp",
+      "modelo": "INFINIX HOT 70 NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "infinix-hot-70-roxo.webp",
+      "modelo": "INFINIX HOT 70 NFC",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "realme-c100i-cinza.webp",
+      "modelo": "REALME C100i NFC",
+      "cor": "Cinza"
+    },
+    {
+      "arquivo": "realme-c100i-roxo.webp",
+      "modelo": "REALME C100i NFC",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "realme-c100x-azul.webp",
+      "modelo": "REALME C100X NFC",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "realme-c100x-dourado.webp",
+      "modelo": "REALME C100X NFC",
+      "cor": "Dourado"
+    },
+    {
+      "arquivo": "realme-c71-4g-branco.webp",
+      "modelo": "REALME C71 , NFC",
+      "cor": "Branco"
+    },
+    {
+      "arquivo": "realme-c71-5g-verde.webp",
+      "modelo": "REALME C71 , NFC",
+      "cor": "Verde"
+    },
+    {
+      "arquivo": "realme-c71-5g-roxo.webp",
+      "modelo": "REALME C71 , NFC",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "realme-c75-dourado.webp",
+      "modelo": "REALME C75 NFC",
+      "cor": "Dourado"
+    },
+    {
+      "arquivo": "realme-c75-preto.webp",
+      "modelo": "REALME C75 NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "realme-c85-azul.webp",
+      "modelo": "REALME C85 NFC",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "realme-c85-preto.webp",
+      "modelo": "REALME C85 NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "realme-c85-pro-roxo.webp",
+      "modelo": "REALME C85 Pro NFC",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "realme-c85-pro-verde.webp",
+      "modelo": "REALME C85 Pro NFC",
+      "cor": "Verde"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-4g-preto.webp",
+      "modelo": "Xiaomi NOTE 15 Pro NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-4g-titanio.webp",
+      "modelo": "Xiaomi NOTE 15 Pro NFC",
+      "cor": "Titânio"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-roxo.webp",
+      "modelo": "Xiaomi NOTE 15 Pro NFC",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-azul.webp",
+      "modelo": "Xiaomi NOTE 15 Pro NFC",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-natural.webp",
+      "modelo": "Xiaomi NOTE 15 Pro NFC",
+      "cor": "Natural"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-azul.webp",
+      "modelo": "Xiaomi NOTE 17 NFC",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-preto.webp",
+      "modelo": "Xiaomi NOTE 17 NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-preto.webp",
+      "modelo": "Xiaomi NOTE 17 Pro Max NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-verde.webp",
+      "modelo": "Xiaomi NOTE 17 Pro Max NFC",
+      "cor": "Verde"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-rosa.webp",
+      "modelo": "Xiaomi NOTE 17 Pro Max NFC",
+      "cor": "Rosa"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-roxo.webp",
+      "modelo": "Xiaomi NOTE 17 Pro Max NFC",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-laranja.webp",
+      "modelo": "Xiaomi NOTE 17 Pro NFC",
+      "cor": "Laranja"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-preto.webp",
+      "modelo": "Xiaomi NOTE 17 Pro NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-roxo.webp",
+      "modelo": "Xiaomi NOTE 17 Pro NFC",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-azul.webp",
+      "modelo": "Xiaomi NOTE 17 Pro NFC",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "poco-c85-pro-preto.webp",
+      "modelo": "Xiaomi Poco C85 Pro NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "poco-c85-pro-verde.webp",
+      "modelo": "Xiaomi Poco C85 Pro NFC",
+      "cor": "Verde"
+    },
+    {
+      "arquivo": "poco-c95-pro-preto.webp",
+      "modelo": "Xiaomi Poco C95 Pro NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "poco-c95-pro-verde.webp",
+      "modelo": "Xiaomi Poco C95 Pro NFC",
+      "cor": "Verde"
+    },
+    {
+      "arquivo": "poco-f9-pro-branco.webp",
+      "modelo": "Xiaomi Poco F9 Pro NFC",
+      "cor": "Branco"
+    },
+    {
+      "arquivo": "poco-f9-pro-preto.webp",
+      "modelo": "Xiaomi Poco F9 Pro NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "poco-f9-pro-verde.webp",
+      "modelo": "Xiaomi Poco F9 Pro NFC",
+      "cor": "Verde"
+    },
+    {
+      "arquivo": "poco-f9-ultra-azul.webp",
+      "modelo": "Xiaomi Poco F9 Ultra NFC",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "poco-f9-ultra-preto.webp",
+      "modelo": "Xiaomi Poco F9 Ultra NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "poco-f9-ultra-vermelho.webp",
+      "modelo": "Xiaomi Poco F9 Ultra NFC",
+      "cor": "Vermelho"
+    },
+    {
+      "arquivo": "poco-x8-branco.webp",
+      "modelo": "Xiaomi Poco X8 NFC",
+      "cor": "Branco"
+    },
+    {
+      "arquivo": "poco-x8-preto.webp",
+      "modelo": "Xiaomi Poco X8 NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "poco-x8-laranja.webp",
+      "modelo": "Xiaomi Poco X8 NFC",
+      "cor": "Laranja"
+    },
+    {
+      "arquivo": "poco-x8-pro-max-azul.webp",
+      "modelo": "Xiaomi Poco X8 Pro Max NFC",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "poco-x8-pro-max-branco.webp",
+      "modelo": "Xiaomi Poco X8 Pro Max NFC",
+      "cor": "Branco"
+    },
+    {
+      "arquivo": "poco-x8-pro-max-preto.webp",
+      "modelo": "Xiaomi Poco X8 Pro Max NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "poco-x8-pro-amarelo.webp",
+      "modelo": "Xiaomi Poco X8 Pro NFC",
+      "cor": "Amarelo"
+    },
+    {
+      "arquivo": "poco-x8-pro-verde.webp",
+      "modelo": "Xiaomi Poco X8 Pro NFC",
+      "cor": "Verde"
+    },
+    {
+      "arquivo": "poco-x8-pro-branco.webp",
+      "modelo": "Xiaomi Poco X8 Pro NFC",
+      "cor": "Branco"
+    },
+    {
+      "arquivo": "poco-x8-pro-preto.webp",
+      "modelo": "Xiaomi Poco X8 Pro NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "poco-x8s-azul.webp",
+      "modelo": "Xiaomi Poco X8S NFC",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "poco-x8s-branco.webp",
+      "modelo": "Xiaomi Poco X8S NFC",
+      "cor": "Branco"
+    },
+    {
+      "arquivo": "poco-x8s-preto.webp",
+      "modelo": "Xiaomi Poco X8S NFC",
+      "cor": "Preto"
     }
   ],
   "android": {
@@ -2445,7 +2720,54 @@
       "xiaomi-redmi-note-17-pro": "redmi-note-17-pro",
       "xiaomi-redmi-note-17-pro-5g": "redmi-note-17-pro",
       "xiaomi-redmi-note-17-pro-max": "redmi-note-17-pro-max",
-      "xiaomi-redmi-note-17-pro-max-5g": "redmi-note-17-pro-max"
+      "xiaomi-redmi-note-17-pro-max-5g": "redmi-note-17-pro-max",
+      "infinix-hot-70-nfc": "infinix-hot-70",
+      "infinix-hot-70-nfc-4g": "infinix-hot-70",
+      "infinix-hot-70-nfc-5g": "infinix-hot-70",
+      "realme-c100i-nfc": "realme-c100i",
+      "realme-c100i-nfc-4g": "realme-c100i",
+      "realme-c100i-nfc-5g": "realme-c100i",
+      "realme-c100x-nfc": "realme-c100x",
+      "realme-c100x-nfc-4g": "realme-c100x",
+      "realme-c100x-nfc-5g": "realme-c100x",
+      "realme-c71-nfc-4g": "realme-c71-4g",
+      "realme-c71-nfc-5g": "realme-c71-5g",
+      "realme-c75-nfc": "realme-c75",
+      "realme-c75-nfc-4g": "realme-c75",
+      "realme-c75-nfc-5g": "realme-c75",
+      "realme-c85-nfc-4g": "realme-c85",
+      "realme-c85-nfc-5g": "realme-c85-5g",
+      "realme-c85-pro-nfc": "realme-c85-pro",
+      "realme-c85-pro-nfc-4g": "realme-c85-pro",
+      "realme-c85-pro-nfc-5g": "realme-c85-pro",
+      "xiaomi-note-15-pro-nfc-4g": "redmi-note-15-pro-4g",
+      "xiaomi-note-15-pro-nfc-5g": "redmi-note-15-pro-5g",
+      "xiaomi-note-15-pro-plus-nfc": "redmi-note-15-pro-plus",
+      "xiaomi-note-15-pro-plus-nfc-5g": "redmi-note-15-pro-plus",
+      "xiaomi-note-17-nfc-4g": "redmi-note-17-4g",
+      "xiaomi-note-17-nfc-5g": "redmi-note-17-5g",
+      "xiaomi-note-17-pro-max-nfc": "redmi-note-17-pro-max",
+      "xiaomi-note-17-pro-max-nfc-5g": "redmi-note-17-pro-max",
+      "xiaomi-note-17-pro-nfc": "redmi-note-17-pro",
+      "xiaomi-note-17-pro-nfc-5g": "redmi-note-17-pro",
+      "xiaomi-poco-c85-pro-nfc": "poco-c85-pro",
+      "xiaomi-poco-c85-pro-nfc-4g": "poco-c85-pro",
+      "xiaomi-poco-c85-pro-nfc-5g": "poco-c85-pro",
+      "xiaomi-poco-c95-pro-nfc": "poco-c95-pro",
+      "xiaomi-poco-c95-pro-nfc-4g": "poco-c95-pro",
+      "xiaomi-poco-c95-pro-nfc-5g": "poco-c95-pro",
+      "xiaomi-poco-f9-pro-nfc": "poco-f9-pro",
+      "xiaomi-poco-f9-pro-nfc-5g": "poco-f9-pro",
+      "xiaomi-poco-f9-ultra-nfc": "poco-f9-ultra",
+      "xiaomi-poco-f9-ultra-nfc-5g": "poco-f9-ultra",
+      "xiaomi-poco-x8-nfc": "poco-x8",
+      "xiaomi-poco-x8-nfc-5g": "poco-x8",
+      "xiaomi-poco-x8-pro-max-nfc": "poco-x8-pro-max",
+      "xiaomi-poco-x8-pro-max-nfc-5g": "poco-x8-pro-max",
+      "xiaomi-poco-x8-pro-nfc": "poco-x8-pro",
+      "xiaomi-poco-x8-pro-nfc-5g": "poco-x8-pro",
+      "xiaomi-poco-x8s-nfc": "poco-x8s",
+      "xiaomi-poco-x8s-nfc-5g": "poco-x8s"
     },
     "variants": {
       "go-mi-go-17-plus|6|128gb|branco": "imagens/go-mi-go-17-plus-branco.webp",
