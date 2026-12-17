@@ -2379,6 +2379,16 @@
       "arquivo": "poco-x8s-preto.webp",
       "modelo": "Xiaomi Poco X8S NFC",
       "cor": "Preto"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-plus-azul.webp",
+      "modelo": "Xiaomi NOTE 15 Pro+ NFC",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-plus-preto.webp",
+      "modelo": "Xiaomi NOTE 15 Pro+ NFC",
+      "cor": "Preto"
     }
   ],
   "android": {
