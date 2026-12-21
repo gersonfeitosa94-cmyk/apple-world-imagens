@@ -2954,6 +2954,16 @@
       "arquivo": "iphone-18-pro-max-silver.webp",
       "modelo": "IPHONE 18 PRO MAX",
       "cor": "cinza"
+    },
+    {
+      "arquivo": "iphone-17-lilas.webp",
+      "modelo": "IPHONE 17",
+      "cor": "roxo"
+    },
+    {
+      "arquivo": "iphone-17-pro-max-silver.webp",
+      "modelo": "IPHONE 17 PRO MAX",
+      "cor": "branco"
     }
   ],
   "android": {
