@@ -1,7 +1,7 @@
 {
   "projeto": "Apple World | Janelinha dos Trampos",
-  "total_imagens": 270,
-  "aprovadas": 270,
+  "total_imagens": 271,
+  "aprovadas": 271,
   "status": "aprovado_e_publicado",
   "publicado_no_github": true,
   "arquivos": [
@@ -2864,6 +2864,76 @@
       "arquivo": "redmi-note-17-4g-verde.webp",
       "modelo": "Xiaomi Redmi Note 17 NFC",
       "cor": "Verde"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-gold.webp",
+      "modelo": "redmi note 17 pro max",
+      "cor": "gold"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-gold.webp",
+      "modelo": "redmi note 17 pro max",
+      "cor": "gold blush"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-gold.webp",
+      "modelo": "redmi note 17 pro max 5g",
+      "cor": "gold"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-gold.webp",
+      "modelo": "redmi note 17 pro max 5g",
+      "cor": "gold blush"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-gold.webp",
+      "modelo": "xiaomi note 17 pro max",
+      "cor": "gold"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-gold.webp",
+      "modelo": "xiaomi note 17 pro max",
+      "cor": "gold blush"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-gold.webp",
+      "modelo": "xiaomi note 17 pro max 5g",
+      "cor": "gold"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-gold.webp",
+      "modelo": "xiaomi note 17 pro max 5g",
+      "cor": "gold blush"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-gold.webp",
+      "modelo": "xiaomi redmi note 17 pro max",
+      "cor": "gold"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-gold.webp",
+      "modelo": "xiaomi redmi note 17 pro max",
+      "cor": "gold blush"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-gold.webp",
+      "modelo": "xiaomi redmi note 17 pro max 5g",
+      "cor": "gold"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-gold.webp",
+      "modelo": "xiaomi redmi note 17 pro max 5g",
+      "cor": "gold blush"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-gold.webp",
+      "modelo": "Xiaomi NOTE 17 Pro Max NFC",
+      "cor": "Gold"
+    },
+    {
+      "arquivo": "redmi-note-17-pro-max-gold.webp",
+      "modelo": "Xiaomi NOTE 17 Pro Max NFC",
+      "cor": "Gold Blush"
     }
   ],
   "android": {
@@ -2872,7 +2942,7 @@
     "path_type": "relative_to_repository_root",
     "counts": {
       "models": 52,
-      "images": 158,
+      "images": 159,
       "unique_variants": 224,
       "supplier_offer_rows": 221
     },
@@ -3057,7 +3127,9 @@
         "verde": "imagens/redmi-note-17-pro-max-verde.webp",
         "preto": "imagens/redmi-note-17-pro-max-preto.webp",
         "rosa": "imagens/redmi-note-17-pro-max-rosa.webp",
-        "roxo": "imagens/redmi-note-17-pro-max-roxo.webp"
+        "roxo": "imagens/redmi-note-17-pro-max-roxo.webp",
+        "gold": "imagens/redmi-note-17-pro-max-gold.webp",
+        "gold-blush": "imagens/redmi-note-17-pro-max-gold.webp"
       },
       "poco-c71": {
         "azul": "imagens/poco-c71-azul.webp",
