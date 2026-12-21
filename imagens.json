@@ -1,7 +1,7 @@
 {
   "projeto": "Apple World | Janelinha dos Trampos",
-  "total_imagens": 247,
-  "aprovadas": 247,
+  "total_imagens": 270,
+  "aprovadas": 270,
   "status": "aprovado_e_publicado",
   "publicado_no_github": true,
   "arquivos": [
@@ -2389,6 +2389,226 @@
       "arquivo": "redmi-note-15-pro-plus-preto.webp",
       "modelo": "Xiaomi NOTE 15 Pro+ NFC",
       "cor": "Preto"
+    },
+    {
+      "arquivo": "ccit-s18-pro-max-preto.webp",
+      "modelo": "ccit s18 pro max",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "ccit-s18-pro-max-azul.webp",
+      "modelo": "ccit s18 pro max",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "ccit-s18-pro-max-bordo.webp",
+      "modelo": "ccit s18 pro max",
+      "cor": "bordó"
+    },
+    {
+      "arquivo": "hotwav-a17-pro-max-prata.webp",
+      "modelo": "hotwav a17 pro max",
+      "cor": "cinza"
+    },
+    {
+      "arquivo": "hotwav-a17-pro-max-bordo.webp",
+      "modelo": "hotwav a17 pro max",
+      "cor": "bordó"
+    },
+    {
+      "arquivo": "hotwav-a18-pro-max-roxo.webp",
+      "modelo": "hotwav a18 pro max",
+      "cor": "roxo"
+    },
+    {
+      "arquivo": "hotwav-cyber-18-preto.webp",
+      "modelo": "hotwav cyber 18",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "hotwav-cyber-18-laranja.webp",
+      "modelo": "hotwav cyber 18",
+      "cor": "laranja"
+    },
+    {
+      "arquivo": "hotwav-x100-branco.webp",
+      "modelo": "hotwav x100",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "hotwav-x100-preto.webp",
+      "modelo": "hotwav x100",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "hotwav-x100-dourado.webp",
+      "modelo": "hotwav x100",
+      "cor": "dourado"
+    },
+    {
+      "arquivo": "hotwav-x26-ultra-branco.webp",
+      "modelo": "hotwav x26 ultra",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "hotwav-x26-ultra-vermelho.webp",
+      "modelo": "hotwav x26 ultra",
+      "cor": "vermelho"
+    },
+    {
+      "arquivo": "hotwav-x26-ultra-laranja.webp",
+      "modelo": "hotwav x26 ultra",
+      "cor": "laranja"
+    },
+    {
+      "arquivo": "hotwav-x26-ultra-cinza.webp",
+      "modelo": "hotwav x26 ultra",
+      "cor": "cinza"
+    },
+    {
+      "arquivo": "go-mi-go-17-plus-branco.webp",
+      "modelo": "go 17 plus",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "go-mi-go-17-plus-preto.webp",
+      "modelo": "go 17 plus",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "go-mi-go-17-plus-laranja.webp",
+      "modelo": "go 17 plus",
+      "cor": "laranja"
+    },
+    {
+      "arquivo": "go-mi-go-17-plus-cinza.webp",
+      "modelo": "go 17 plus",
+      "cor": "cinza"
+    },
+    {
+      "arquivo": "tecno-g03-prata.webp",
+      "modelo": "tecno g03",
+      "cor": "cinza"
+    },
+    {
+      "arquivo": "redmi-a5-verde.webp",
+      "modelo": "xiaomi redmi a5",
+      "cor": "verde"
+    },
+    {
+      "arquivo": "redmi-a5-verde.webp",
+      "modelo": "redmi a5",
+      "cor": "verde"
+    },
+    {
+      "arquivo": "redmi-17-branco.webp",
+      "modelo": "xiaomi redmi 17",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "redmi-17-branco.webp",
+      "modelo": "redmi 17",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "redmi-note-14-pro-plus-azul.webp",
+      "modelo": "xiaomi redmi note 14 pro plus",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "redmi-note-15-preto.webp",
+      "modelo": "xiaomi redmi note 15 4g",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "redmi-note-15-roxo.webp",
+      "modelo": "xiaomi redmi note 15 4g",
+      "cor": "roxo"
+    },
+    {
+      "arquivo": "redmi-note-15-azul.webp",
+      "modelo": "xiaomi redmi note 15 4g",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-natural.webp",
+      "modelo": "xiaomi redmi note 15 pro 5g",
+      "cor": "cinza"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-natural.webp",
+      "modelo": "redmi note 15 pro 5g",
+      "cor": "cinza"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-natural.webp",
+      "modelo": "xiaomi note 15 pro 5g",
+      "cor": "cinza"
+    },
+    {
+      "arquivo": "xiaomi-17t-branco.webp",
+      "modelo": "xiaomi 17t",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "xiaomi-17t-preto.webp",
+      "modelo": "xiaomi 17t",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "xiaomi-17t-roxo.webp",
+      "modelo": "xiaomi 17t",
+      "cor": "roxo"
+    },
+    {
+      "arquivo": "poco-c95-pro-azul.webp",
+      "modelo": "xiaomi poco c95 pro",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "poco-c95-pro-azul.webp",
+      "modelo": "poco c95 pro",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "poco-c95-pro-azul.webp",
+      "modelo": "Xiaomi Poco C95 Pro NFC",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "poco-x8-pro-max-laranja.webp",
+      "modelo": "xiaomi poco x8 pro max",
+      "cor": "laranja"
+    },
+    {
+      "arquivo": "poco-x8-pro-max-laranja.webp",
+      "modelo": "poco x8 pro max",
+      "cor": "laranja"
+    },
+    {
+      "arquivo": "poco-x8-pro-max-laranja.webp",
+      "modelo": "poco x8 pro max 5g",
+      "cor": "laranja"
+    },
+    {
+      "arquivo": "poco-x8-pro-max-laranja.webp",
+      "modelo": "xiaomi poco x8 pro max 5g",
+      "cor": "laranja"
+    },
+    {
+      "arquivo": "poco-x8-pro-max-laranja.webp",
+      "modelo": "Xiaomi Poco X8 Pro Max NFC",
+      "cor": "laranja"
+    },
+    {
+      "arquivo": "realme-p4-lite-cinza.webp",
+      "modelo": "realme p4 lite",
+      "cor": "cinza"
+    },
+    {
+      "arquivo": "realme-p4-power-prata.webp",
+      "modelo": "realme p4 power",
+      "cor": "cinza"
     }
   ],
   "android": {
@@ -2396,9 +2616,9 @@
     "scope": "android",
     "path_type": "relative_to_repository_root",
     "counts": {
-      "models": 46,
-      "images": 135,
-      "unique_variants": 220,
+      "models": 52,
+      "images": 158,
+      "unique_variants": 224,
       "supplier_offer_rows": 221
     },
     "models": {
@@ -2407,7 +2627,9 @@
         "roxo": "imagens/hotwav-a17-pro-max-roxo.webp",
         "prata": "imagens/hotwav-a17-pro-max-prata.webp",
         "laranja": "imagens/hotwav-a17-pro-max-laranja.webp",
-        "azul": "imagens/hotwav-a17-pro-max-azul.webp"
+        "azul": "imagens/hotwav-a17-pro-max-azul.webp",
+        "cinza": "imagens/hotwav-a17-pro-max-prata.webp",
+        "bordo": "imagens/hotwav-a17-pro-max-bordo.webp"
       },
       "hotwav-note-17-max": {
         "preto": "imagens/hotwav-note-17-max-preto.webp",
@@ -2420,7 +2642,8 @@
         "prata": "imagens/hotwav-a18-pro-max-prata.webp",
         "laranja": "imagens/hotwav-a18-pro-max-laranja.webp",
         "cinza": "imagens/hotwav-a18-pro-max-cinza.webp",
-        "bordo": "imagens/hotwav-a18-pro-max-bordo.webp"
+        "bordo": "imagens/hotwav-a18-pro-max-bordo.webp",
+        "roxo": "imagens/hotwav-a18-pro-max-roxo.webp"
       },
       "go-mi-go-17-plus": {
         "cinza": "imagens/go-mi-go-17-plus-cinza.webp",
@@ -2431,7 +2654,8 @@
       "tecno-g03": {
         "preto": "imagens/tecno-g03-preto.webp",
         "prata": "imagens/tecno-g03-prata.webp",
-        "roxo": "imagens/tecno-g03-roxo.webp"
+        "roxo": "imagens/tecno-g03-roxo.webp",
+        "cinza": "imagens/tecno-g03-prata.webp"
       },
       "infinix-hot-70": {
         "preto": "imagens/infinix-hot-70-preto.webp",
@@ -2489,11 +2713,13 @@
       },
       "realme-p4-power": {
         "laranja": "imagens/realme-p4-power-laranja.webp",
-        "prata": "imagens/realme-p4-power-prata.webp"
+        "prata": "imagens/realme-p4-power-prata.webp",
+        "cinza": "imagens/realme-p4-power-prata.webp"
       },
       "realme-p4-lite": {
         "roxo": "imagens/realme-p4-lite-roxo.webp",
-        "titanio": "imagens/realme-p4-lite-titanio.webp"
+        "titanio": "imagens/realme-p4-lite-titanio.webp",
+        "cinza": "imagens/realme-p4-lite-cinza.webp"
       },
       "realme-note-80": {
         "azul": "imagens/realme-note-80-azul.webp",
@@ -2510,7 +2736,8 @@
       "redmi-a5": {
         "preto": "imagens/redmi-a5-preto.webp",
         "azul": "imagens/redmi-a5-azul.webp",
-        "dourado": "imagens/redmi-a5-dourado.webp"
+        "dourado": "imagens/redmi-a5-dourado.webp",
+        "verde": "imagens/redmi-a5-verde.webp"
       },
       "redmi-a7-pro": {
         "preto": "imagens/redmi-a7-pro-preto.webp",
@@ -2531,7 +2758,8 @@
         "roxo": "imagens/redmi-17-roxo.webp",
         "preto": "imagens/redmi-17-preto.webp",
         "azul": "imagens/redmi-17-azul.webp",
-        "verde": "imagens/redmi-17-verde.webp"
+        "verde": "imagens/redmi-17-verde.webp",
+        "branco": "imagens/redmi-17-branco.webp"
       },
       "redmi-note-15": {
         "roxo": "imagens/redmi-note-15-roxo.webp",
@@ -2542,7 +2770,8 @@
         "preto": "imagens/redmi-note-15-pro-5g-preto.webp",
         "roxo": "imagens/redmi-note-15-pro-5g-roxo.webp",
         "natural": "imagens/redmi-note-15-pro-5g-natural.webp",
-        "azul": "imagens/redmi-note-15-pro-5g-azul.webp"
+        "azul": "imagens/redmi-note-15-pro-5g-azul.webp",
+        "cinza": "imagens/redmi-note-15-pro-5g-natural.webp"
       },
       "redmi-note-15-pro-4g": {
         "preto": "imagens/redmi-note-15-pro-4g-preto.webp",
@@ -2596,7 +2825,8 @@
       },
       "poco-c95-pro": {
         "preto": "imagens/poco-c95-pro-preto.webp",
-        "verde": "imagens/poco-c95-pro-verde.webp"
+        "verde": "imagens/poco-c95-pro-verde.webp",
+        "azul": "imagens/poco-c95-pro-azul.webp"
       },
       "poco-x8": {
         "preto": "imagens/poco-x8-preto.webp",
@@ -2617,7 +2847,8 @@
       "poco-x8-pro-max": {
         "azul": "imagens/poco-x8-pro-max-azul.webp",
         "preto": "imagens/poco-x8-pro-max-preto.webp",
-        "branco": "imagens/poco-x8-pro-max-branco.webp"
+        "branco": "imagens/poco-x8-pro-max-branco.webp",
+        "laranja": "imagens/poco-x8-pro-max-laranja.webp"
       },
       "poco-f9-pro": {
         "preto": "imagens/poco-f9-pro-preto.webp",
@@ -2628,6 +2859,34 @@
         "preto": "imagens/poco-f9-ultra-preto.webp",
         "azul": "imagens/poco-f9-ultra-azul.webp",
         "vermelho": "imagens/poco-f9-ultra-vermelho.webp"
+      },
+      "ccit-s18-pro-max": {
+        "preto": "imagens/ccit-s18-pro-max-preto.webp",
+        "azul": "imagens/ccit-s18-pro-max-azul.webp",
+        "bordo": "imagens/ccit-s18-pro-max-bordo.webp"
+      },
+      "hotwav-cyber-18": {
+        "preto": "imagens/hotwav-cyber-18-preto.webp",
+        "laranja": "imagens/hotwav-cyber-18-laranja.webp"
+      },
+      "hotwav-x100": {
+        "branco": "imagens/hotwav-x100-branco.webp",
+        "preto": "imagens/hotwav-x100-preto.webp",
+        "dourado": "imagens/hotwav-x100-dourado.webp"
+      },
+      "hotwav-x26-ultra": {
+        "branco": "imagens/hotwav-x26-ultra-branco.webp",
+        "vermelho": "imagens/hotwav-x26-ultra-vermelho.webp",
+        "laranja": "imagens/hotwav-x26-ultra-laranja.webp",
+        "cinza": "imagens/hotwav-x26-ultra-cinza.webp"
+      },
+      "redmi-note-14-pro-plus": {
+        "azul": "imagens/redmi-note-14-pro-plus-azul.webp"
+      },
+      "xiaomi-17t": {
+        "branco": "imagens/xiaomi-17t-branco.webp",
+        "preto": "imagens/xiaomi-17t-preto.webp",
+        "roxo": "imagens/xiaomi-17t-roxo.webp"
       }
     },
     "model_aliases": {
@@ -2777,7 +3036,16 @@
       "xiaomi-poco-x8-pro-nfc": "poco-x8-pro",
       "xiaomi-poco-x8-pro-nfc-5g": "poco-x8-pro",
       "xiaomi-poco-x8s-nfc": "poco-x8s",
-      "xiaomi-poco-x8s-nfc-5g": "poco-x8s"
+      "xiaomi-poco-x8s-nfc-5g": "poco-x8s",
+      "ccit-s18-pro-max": "ccit-s18-pro-max",
+      "hotwav-cyber-18": "hotwav-cyber-18",
+      "hotwav-x100": "hotwav-x100",
+      "hotwav-x26-ultra": "hotwav-x26-ultra",
+      "go-17-plus": "go-mi-go-17-plus",
+      "xiaomi-redmi-note-14-pro-plus": "redmi-note-14-pro-plus",
+      "redmi-note-14-pro-plus": "redmi-note-14-pro-plus",
+      "xiaomi-redmi-note-15-4g": "redmi-note-15",
+      "xiaomi-17t": "xiaomi-17t"
     },
     "variants": {
       "go-mi-go-17-plus|6|128gb|branco": "imagens/go-mi-go-17-plus-branco.webp",
@@ -2999,7 +3267,11 @@
       "redmi-note-17-pro|8|512gb|preto": "imagens/redmi-note-17-pro-preto.webp",
       "tecno-g03|4|128gb|prata": "imagens/tecno-g03-prata.webp",
       "tecno-g03|4|128gb|preto": "imagens/tecno-g03-preto.webp",
-      "tecno-g03|4|128gb|roxo": "imagens/tecno-g03-roxo.webp"
+      "tecno-g03|4|128gb|roxo": "imagens/tecno-g03-roxo.webp",
+      "hotwav-a17-pro-max|4|128gb|cinza": "imagens/hotwav-a17-pro-max-prata.webp",
+      "tecno-g03|4|128gb|cinza": "imagens/tecno-g03-prata.webp",
+      "redmi-note-15-pro-5g|8|512gb|cinza": "imagens/redmi-note-15-pro-5g-natural.webp",
+      "realme-p4-power|8|256gb|cinza": "imagens/realme-p4-power-prata.webp"
     }
   }
 }
