@@ -1,7 +1,7 @@
 {
   "projeto": "Apple World | Janelinha dos Trampos",
-  "total_imagens": 271,
-  "aprovadas": 271,
+  "total_imagens": 276,
+  "aprovadas": 276,
   "status": "aprovado_e_publicado",
   "publicado_no_github": true,
   "arquivos": [
@@ -2964,6 +2964,31 @@
       "arquivo": "iphone-17-pro-max-silver.webp",
       "modelo": "IPHONE 17 PRO MAX",
       "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-12-branco.webp",
+      "modelo": "IPHONE 12",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-12-pro-dourado.webp",
+      "modelo": "IPHONE 12 PRO",
+      "cor": "dourado"
+    },
+    {
+      "arquivo": "iphone-13-pro-max-verde.webp",
+      "modelo": "IPHONE 13 PRO MAX",
+      "cor": "verde"
+    },
+    {
+      "arquivo": "iphone-14-plus-amarelo.webp",
+      "modelo": "IPHONE 14 PLUS",
+      "cor": "amarelo"
+    },
+    {
+      "arquivo": "iphone-15-amarelo.webp",
+      "modelo": "IPHONE 15",
+      "cor": "amarelo"
     }
   ],
   "android": {
