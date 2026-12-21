@@ -2934,6 +2934,26 @@
       "arquivo": "redmi-note-17-pro-max-gold.webp",
       "modelo": "Xiaomi NOTE 17 Pro Max NFC",
       "cor": "Gold Blush"
+    },
+    {
+      "arquivo": "iphone-17-pro-prata.webp",
+      "modelo": "IPHONE 17 PRO",
+      "cor": "cinza"
+    },
+    {
+      "arquivo": "iphone-17-pro-max-silver.webp",
+      "modelo": "IPHONE 17 PRO MAX",
+      "cor": "cinza"
+    },
+    {
+      "arquivo": "iphone-18-pro-prata.webp",
+      "modelo": "IPHONE 18 PRO",
+      "cor": "cinza"
+    },
+    {
+      "arquivo": "iphone-18-pro-max-silver.webp",
+      "modelo": "IPHONE 18 PRO MAX",
+      "cor": "cinza"
     }
   ],
   "android": {
