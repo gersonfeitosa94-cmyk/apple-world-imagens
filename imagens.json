@@ -2609,6 +2609,261 @@
       "arquivo": "realme-p4-power-prata.webp",
       "modelo": "realme p4 power",
       "cor": "cinza"
+    },
+    {
+      "arquivo": "realme-c71-4g-branco.webp",
+      "modelo": "REALME C71",
+      "cor": "Branco"
+    },
+    {
+      "arquivo": "realme-c71-5g-verde.webp",
+      "modelo": "REALME C71",
+      "cor": "Verde"
+    },
+    {
+      "arquivo": "realme-c71-5g-roxo.webp",
+      "modelo": "REALME C71",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-4g-preto.webp",
+      "modelo": "REDMI Note 15 Pro",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-4g-titanio.webp",
+      "modelo": "REDMI Note 15 Pro",
+      "cor": "Titânio"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-azul.webp",
+      "modelo": "REDMI Note 15 Pro",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-roxo.webp",
+      "modelo": "REDMI Note 15 Pro",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-natural.webp",
+      "modelo": "REDMI Note 15 Pro",
+      "cor": "Cinza"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-4g-preto.webp",
+      "modelo": "Xiaomi NOTE 15 Pro",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-4g-titanio.webp",
+      "modelo": "Xiaomi NOTE 15 Pro",
+      "cor": "Titânio"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-azul.webp",
+      "modelo": "Xiaomi NOTE 15 Pro",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-roxo.webp",
+      "modelo": "Xiaomi NOTE 15 Pro",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-natural.webp",
+      "modelo": "Xiaomi NOTE 15 Pro",
+      "cor": "Cinza"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-4g-preto.webp",
+      "modelo": "Xiaomi Redmi Note 15 Pro",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-4g-titanio.webp",
+      "modelo": "Xiaomi Redmi Note 15 Pro",
+      "cor": "Titânio"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-azul.webp",
+      "modelo": "Xiaomi Redmi Note 15 Pro",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-roxo.webp",
+      "modelo": "Xiaomi Redmi Note 15 Pro",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-natural.webp",
+      "modelo": "Xiaomi Redmi Note 15 Pro",
+      "cor": "Cinza"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-4g-preto.webp",
+      "modelo": "REDMI Note 15 Pro NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-4g-titanio.webp",
+      "modelo": "REDMI Note 15 Pro NFC",
+      "cor": "Titânio"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-azul.webp",
+      "modelo": "REDMI Note 15 Pro NFC",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-roxo.webp",
+      "modelo": "REDMI Note 15 Pro NFC",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-natural.webp",
+      "modelo": "REDMI Note 15 Pro NFC",
+      "cor": "Cinza"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-natural.webp",
+      "modelo": "Xiaomi NOTE 15 Pro NFC",
+      "cor": "Cinza"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-4g-preto.webp",
+      "modelo": "Xiaomi Redmi Note 15 Pro NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-4g-titanio.webp",
+      "modelo": "Xiaomi Redmi Note 15 Pro NFC",
+      "cor": "Titânio"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-azul.webp",
+      "modelo": "Xiaomi Redmi Note 15 Pro NFC",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-roxo.webp",
+      "modelo": "Xiaomi Redmi Note 15 Pro NFC",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "redmi-note-15-pro-5g-natural.webp",
+      "modelo": "Xiaomi Redmi Note 15 Pro NFC",
+      "cor": "Cinza"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-azul.webp",
+      "modelo": "REDMI Note 17",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-preto.webp",
+      "modelo": "REDMI Note 17",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-roxo.webp",
+      "modelo": "REDMI Note 17",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-verde.webp",
+      "modelo": "REDMI Note 17",
+      "cor": "Verde"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-azul.webp",
+      "modelo": "Xiaomi NOTE 17",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-preto.webp",
+      "modelo": "Xiaomi NOTE 17",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-roxo.webp",
+      "modelo": "Xiaomi NOTE 17",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-verde.webp",
+      "modelo": "Xiaomi NOTE 17",
+      "cor": "Verde"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-azul.webp",
+      "modelo": "Xiaomi Redmi Note 17",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-preto.webp",
+      "modelo": "Xiaomi Redmi Note 17",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-roxo.webp",
+      "modelo": "Xiaomi Redmi Note 17",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-verde.webp",
+      "modelo": "Xiaomi Redmi Note 17",
+      "cor": "Verde"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-azul.webp",
+      "modelo": "REDMI Note 17 NFC",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-preto.webp",
+      "modelo": "REDMI Note 17 NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-roxo.webp",
+      "modelo": "REDMI Note 17 NFC",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-verde.webp",
+      "modelo": "REDMI Note 17 NFC",
+      "cor": "Verde"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-roxo.webp",
+      "modelo": "Xiaomi NOTE 17 NFC",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-verde.webp",
+      "modelo": "Xiaomi NOTE 17 NFC",
+      "cor": "Verde"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-azul.webp",
+      "modelo": "Xiaomi Redmi Note 17 NFC",
+      "cor": "Azul"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-preto.webp",
+      "modelo": "Xiaomi Redmi Note 17 NFC",
+      "cor": "Preto"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-roxo.webp",
+      "modelo": "Xiaomi Redmi Note 17 NFC",
+      "cor": "Roxo"
+    },
+    {
+      "arquivo": "redmi-note-17-4g-verde.webp",
+      "modelo": "Xiaomi Redmi Note 17 NFC",
+      "cor": "Verde"
     }
   ],
   "android": {
