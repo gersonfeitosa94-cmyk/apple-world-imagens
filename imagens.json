@@ -1,7 +1,7 @@
 {
   "projeto": "Apple World | Janelinha dos Trampos",
-  "total_imagens": 276,
-  "aprovadas": 276,
+  "total_imagens": 280,
+  "aprovadas": 280,
   "status": "aprovado_e_publicado",
   "publicado_no_github": true,
   "arquivos": [
@@ -2989,6 +2989,46 @@
       "arquivo": "iphone-15-amarelo.webp",
       "modelo": "IPHONE 15",
       "cor": "amarelo"
+    },
+    {
+      "arquivo": "iphone-17-air-azul(1)-1.webp",
+      "modelo": "IPHONE 17 AIR",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-17-air-branco(1).webp",
+      "modelo": "IPHONE 17 AIR",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-17-air-dourado(1).webp",
+      "modelo": "IPHONE 17 AIR",
+      "cor": "dourado"
+    },
+    {
+      "arquivo": "iphone-17-air-preto(1).webp",
+      "modelo": "IPHONE 17 AIR",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "iphone-17-air-azul(1)-1.webp",
+      "modelo": "IPHONE AIR",
+      "cor": "azul"
+    },
+    {
+      "arquivo": "iphone-17-air-branco(1).webp",
+      "modelo": "IPHONE AIR",
+      "cor": "branco"
+    },
+    {
+      "arquivo": "iphone-17-air-dourado(1).webp",
+      "modelo": "IPHONE AIR",
+      "cor": "dourado"
+    },
+    {
+      "arquivo": "iphone-17-air-preto(1).webp",
+      "modelo": "IPHONE AIR",
+      "cor": "preto"
     }
   ],
   "android": {
