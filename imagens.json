@@ -3034,6 +3034,21 @@
       "arquivo": "iphone-14-amarelo.webp",
       "modelo": "IPHONE 14",
       "cor": "amarelo"
+    },
+    {
+      "arquivo": "realme-c71-4g-verde-escuro.webp",
+      "modelo": "realme c71 4g",
+      "cor": "verde"
+    },
+    {
+      "arquivo": "realme-c75-preto.webp",
+      "modelo": "realme c75 5g",
+      "cor": "preto"
+    },
+    {
+      "arquivo": "realme-c75-dourado.webp",
+      "modelo": "realme c75 5g",
+      "cor": "dourado"
     }
   ],
   "android": {
@@ -3114,7 +3129,8 @@
       },
       "realme-c71-4g": {
         "verde-escuro": "imagens/realme-c71-4g-verde-escuro.webp",
-        "branco": "imagens/realme-c71-4g-branco.webp"
+        "branco": "imagens/realme-c71-4g-branco.webp",
+        "verde": "imagens/realme-c71-4g-verde-escuro.webp"
       },
       "realme-c85-pro": {
         "verde": "imagens/realme-c85-pro-verde.webp",
@@ -3472,7 +3488,8 @@
       "xiaomi-redmi-note-14-pro-plus": "redmi-note-14-pro-plus",
       "redmi-note-14-pro-plus": "redmi-note-14-pro-plus",
       "xiaomi-redmi-note-15-4g": "redmi-note-15",
-      "xiaomi-17t": "xiaomi-17t"
+      "xiaomi-17t": "xiaomi-17t",
+      "realme-c75-5g": "realme-c75"
     },
     "variants": {
       "go-mi-go-17-plus|6|128gb|branco": "imagens/go-mi-go-17-plus-branco.webp",
@@ -3698,7 +3715,8 @@
       "hotwav-a17-pro-max|4|128gb|cinza": "imagens/hotwav-a17-pro-max-prata.webp",
       "tecno-g03|4|128gb|cinza": "imagens/tecno-g03-prata.webp",
       "redmi-note-15-pro-5g|8|512gb|cinza": "imagens/redmi-note-15-pro-5g-natural.webp",
-      "realme-p4-power|8|256gb|cinza": "imagens/realme-p4-power-prata.webp"
+      "realme-p4-power|8|256gb|cinza": "imagens/realme-p4-power-prata.webp",
+      "realme-c71-4g|4|128gb|verde": "imagens/realme-c71-4g-verde-escuro.webp"
     }
   }
 }
